@@ -139,13 +139,18 @@
 
           <span class="priority">P0</span>
 
-        <button class="vote" type="button" hidden disabled data-topic="what-is-vc"
+        <div class="vote-row">
+
+            <span class="author-hearts" title="作者送出的爱心，不计入读者票数">Morty <b>♥</b> 5</span>
+
+          <button class="vote" type="button" hidden disabled data-topic="what-is-vc"
         aria-label="想看 · 什么是 VC" aria-pressed="false">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.6 12.4C-1.5 6.4 6.5-.2 12 5.5 17.5-.2 25.5 6.4 20.4 12.4Z"/></svg>
   <span>想看</span>
   <strong aria-live="polite"></strong>
 </button>
 
+        </div>
       </div>
     </div>
 
@@ -159,13 +164,18 @@
 
           <span>待写</span>
 
-        <button class="vote" type="button" hidden disabled data-topic="reading-financial-statements"
+        <div class="vote-row">
+
+            <span class="author-hearts" title="作者送出的爱心，不计入读者票数">Morty <b>♥</b> 3</span>
+
+          <button class="vote" type="button" hidden disabled data-topic="reading-financial-statements"
         aria-label="想看 · 如何看财报" aria-pressed="false">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.6 12.4C-1.5 6.4 6.5-.2 12 5.5 17.5-.2 25.5 6.4 20.4 12.4Z"/></svg>
   <span>想看</span>
   <strong aria-live="polite"></strong>
 </button>
 
+        </div>
       </div>
     </div>
 
@@ -179,13 +189,18 @@
 
           <span>待写</span>
 
-        <button class="vote" type="button" hidden disabled data-topic="embodied-ai"
+        <div class="vote-row">
+
+            <span class="author-hearts" title="作者送出的爱心，不计入读者票数">Morty <b>♥</b> 2</span>
+
+          <button class="vote" type="button" hidden disabled data-topic="embodied-ai"
         aria-label="想看 · 硬科技中的具身智能" aria-pressed="false">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.6 12.4C-1.5 6.4 6.5-.2 12 5.5 17.5-.2 25.5 6.4 20.4 12.4Z"/></svg>
   <span>想看</span>
   <strong aria-live="polite"></strong>
 </button>
 
+        </div>
       </div>
     </div>
 
@@ -199,19 +214,24 @@
 
           <span>待写</span>
 
-        <button class="vote" type="button" hidden disabled data-topic="longevity"
+        <div class="vote-row">
+
+            <span class="author-hearts" title="作者送出的爱心，不计入读者票数">Morty <b>♥</b> 1</span>
+
+          <button class="vote" type="button" hidden disabled data-topic="longevity"
         aria-label="想看 · Longevity" aria-pressed="false">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.6 12.4C-1.5 6.4 6.5-.2 12 5.5 17.5-.2 25.5 6.4 20.4 12.4Z"/></svg>
   <span>想看</span>
   <strong aria-live="polite"></strong>
 </button>
 
+        </div>
       </div>
     </div>
 
 
     <p class="vote-status" role="status"></p>
-    <script defer src="votes.js" data-api="https://morty-blog-votes.edchiris.workers.dev/votes"></script>
+    <script defer src="votes.js?v=2" data-api="https://morty-blog-votes.edchiris.workers.dev/votes"></script>
 
 </section>
 <section id="books">

@@ -28,7 +28,7 @@
     if (!row || row.slug !== button.dataset.topic || !Number.isSafeInteger(row.total)) return;
     const pressed = Boolean(row.mine);
     button.setAttribute('aria-pressed', String(pressed));
-    button.querySelector('strong').textContent = row.total;
+    button.querySelector('strong').textContent = row.total > 0 ? row.total : '';
     button.title = pressed ? (english ? 'Undo vote' : '取消想看') : (english ? 'Vote for this topic' : '我想看这篇');
     button.hidden = false;
     button.disabled = false;
