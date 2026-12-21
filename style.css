@@ -123,7 +123,7 @@ h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); letter-spacing: -.047em; font-weight
 .artwork strong { margin-right: auto; }
 .artwork figcaption a { color: var(--soft); font-size: .9rem; white-space: nowrap; }
 .artwork figcaption .source,.artwork figcaption a:hover { color: var(--blue); }
-html:has(.art-viewer[open]) { overflow: hidden; }
+html:has(.art-viewer[open], .spark-viewer[open]) { overflow: hidden; }
 .art-viewer {
   --side: clamp(336px, 38vw, 448px);
   --height: min(89vh, 824px, calc((94vw - var(--side)) * 1.405));
@@ -252,6 +252,105 @@ h2 span { font-weight: 500; }
 .planned .writing-plan { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; font-size: .91rem; }
 .writing-plan span { white-space: nowrap; }
 .writing-plan span time { color: var(--blue); font-weight: 550; }
+.spark-feed { max-width: 32.5rem; margin-inline: auto; }
+.spark-feed .spark-list { display: grid; gap: 24px; }
+.spark-feed h1 { font-size: clamp(1.75rem, 4vw, 2.2rem); margin-bottom: 20px; }
+.spark-carousel { max-width: 38rem; }
+.spark-heading,.spark-controls:not([hidden]) { display: flex; align-items: center; }
+.spark-heading { justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.spark-heading h2 { margin: 0; }
+#sparks-title span { margin-left: .15em; font-size: .8em; vertical-align: .08em; }
+.spark-controls { gap: 10px; color: var(--soft); font-size: .9rem; font-variant-numeric: tabular-nums; }
+.spark-controls button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--edge);
+  color: var(--ink);
+}
+.spark-controls button:hover:enabled { background: var(--panel); }
+.spark-controls button:disabled { cursor: default; opacity: .35; }
+.spark-controls svg { width: 18px; height: 18px; }
+.spark-carousel .spark-list {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(12px, 2vw, 18px);
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.spark-carousel .spark-list::-webkit-scrollbar { display: none; }
+.spark-list:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .spark-carousel .spark-list { scroll-behavior: smooth; }
+}
+.spark {
+  max-width: 32.5rem;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(16px, 4vw, 24px);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+}
+.spark-carousel .spark {
+  flex: 0 0 92%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  scroll-margin-block-start: 5rem;
+}
+.spark-carousel .spark:last-child { scroll-snap-align: end; }
+.spark-carousel .spark:only-child { flex-basis: 100%; }
+.spark header,.spark a { display: flex; align-items: center; }
+.spark header { justify-content: space-between; gap: 12px; margin-bottom: 26px; }
+.spark header a { gap: 12px; color: var(--soft); font-size: .91rem; }
+.spark header img { border-radius: 50%; }
+.spark header strong { display: block; color: var(--ink); font-size: 1.08rem; }
+.spark header svg { width: 28px; height: 28px; fill: #f7b32b; stroke: none; }
+.spark-photos { overflow: hidden; border-radius: 9px; }
+.spark-photos:has(+ .spark-text > *) { margin-bottom: 20px; }
+.spark-photo-row { display: flex; gap: 2px; }
+.spark-photo-row + .spark-photo-row { margin-top: 2px; }
+.spark-photo-row a {
+  flex: var(--ratio) 1 0;
+  min-width: 0;
+  aspect-ratio: var(--ratio);
+  position: relative;
+  cursor: zoom-in;
+  background: var(--panel);
+}
+.spark-photo-row a:focus-visible { outline-offset: -3px; }
+.spark-photo-row img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.spark-viewer {
+  max-width: 94vw;
+  max-height: 90dvh;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+.spark-viewer::backdrop { background: #000d; }
+.spark-viewer img { max-width: inherit; max-height: inherit; cursor: zoom-out; }
+.spark-viewer button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #000a;
+  color: white;
+  font-size: 26px;
+}
+.spark-text { font-size: 1rem; line-height: 1.75; }
+.spark-text :is(h2,h3) { margin-bottom: 1.1em; font-size: 1.13em; }
+.spark-text p { white-space: pre-line; }
+.spark-text p + p { margin-top: 1.15em; }
+.spark-meta { display: block; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--edge); }
+.spark a:hover { text-decoration: underline; text-underline-offset: 4px; }
 #books .entry > div { width: 100%; }
 .reading-list {
   display: grid;
@@ -338,8 +437,7 @@ details ol { padding-left: 20px; }
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; }
 .prose :is(td,th) { padding: 5px 12px; border: 1px solid var(--edge); }
 @media (prefers-reduced-motion: no-preference) {
-  html { scroll-behavior: smooth; }
-  a,.portrait img { transition: background-color .18s,color .18s,box-shadow .18s,transform .18s; }
+  a:not(nav a),.portrait img { transition: background-color .18s,color .18s,box-shadow .18s,transform .18s; }
   .portrait:hover img { transform: scale(1.03); }
 }
 @media (max-width: 1023px) {
