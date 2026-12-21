@@ -1,226 +1,157 @@
-<!DOCTYPE html>
-<html lang=en>
+
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <!-- so meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-    <meta name="description" content="hello, I am Ed and I will share my life and technical articles that I am interested in here">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Ed blog">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Ed blog">
-<meta property="og:description" content="hello, I am Ed and I will share my life and technical articles that I am interested in here">
-<meta property="og:locale" content="en_US">
-<meta property="article:author" content="ed">
-<meta name="twitter:card" content="summary">
-    
-    
-      
-        
-          <link rel="shortcut icon" href="/images/favicon.ico">
-        
-      
-      
-        
-          <link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
-        
-      
-      
-        
-          <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-        
-      
-    
-    <!-- title -->
-    <title>Ed blog</title>
-    <!-- async scripts -->
-    <!-- Google Analytics -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morty 的博客</title>
+  <meta name="description" content="Morty 是 HashKey Chain 的全栈开发者，也是 GCC 的资助志愿者。在这里分享对金融、比特币和创业的思考。">
+  <link rel="canonical" href="https://china-chris.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://china-chris.github.io/">
+  <link rel="alternate" hreflang="en" href="https://china-chris.github.io/en/">
+  <link rel="icon" href="avatar.jpg">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.18c-3.24.71-3.92-1.37-3.92-1.37-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.8 2.73 1.28 3.4.98.11-.76.41-1.28.74-1.57-2.59-.29-5.31-1.29-5.31-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.6.24 2.78.12 3.08.74.81 1.2 1.85 1.2 3.12 0 4.46-2.73 5.44-5.33 5.73.42.37.79 1.08.79 2.19v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="M3 3h5.5L21 21h-5.5zM3 21l7.4-8.4M13.6 10L20 3"/></symbol>
+    <symbol id="telegram" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" stroke="none" d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24ZM5 11.5l12.6-5.2c.9-.3 1.2.2 1.1 1l-1.9 10.1c-.2 1.1-.8 1.3-1.6.8l-4.6-3.4c-.5-.4-.4-.7 0-1.1l5-4.7c.3-.3 0-.5-.3-.3l-6.8 4.4c-.4.3-.8.3-1.3.2l-2.3-.8c-.8-.3-.7-.7.1-1Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="3"/>
+      <circle cx="7" cy="7" r="1.3" fill="currentColor" stroke="none"/>
+      <path d="M7 11v6.5M11.5 11v6.5m0-3.5a3 3 0 0 1 6 0v3.5" stroke-width="2.3"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 0 1-10-10A9 9 0 1 0 21 13Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+
+  <header class="mobile">
+    <button id="menu" aria-label="打开导航" aria-controls="rail" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a href="#home"><img src="avatar.jpg" alt="" width="30" height="30">Morty</a>
+    <div class="languages" role="group" aria-label="切换语言">
 
 
-    <!-- Umami Analytics -->
-
-
-    <!-- styles -->
-    
-<link rel="stylesheet" href="/css/style.css">
-
-    <!-- persian styles -->
-    
-    <!-- rss -->
-    
-    
-	<!-- mathjax -->
-	
-<meta name="generator" content="Hexo 6.3.0"></head>
-
-<body class="max-width mx-auto px3 ltr">
-    
-    <div class="content index py4 h-card">
-        
-          <header id="header">
-  <a class="u-url u-uid" href="/">
-  
-    
-      <img id="logo" alt class="u-logo" src="/images/logo.png" />
-    
-  
-    <div id="title">
-      <h1 class="p-name">Ed blog</h1>
-    </div>
-  </a>
-  <div id="nav">
-    <ul>
-      <li class="icon">
-        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
-      </li>
-      <!--
-     --><li><a href="/">Home</a></li><!--
-   --><!--
-     --><li><a href="/life/">life</a></li><!--
-   --><!--
-     --><li><a href="/archives/">Writing</a></li><!--
-   --><!--
-     --><li><a href="/friendshiplink/">friendshiplink</a></li><!--
-   -->
-    </ul>
-  </div>
-</header>
-
-        
-        <section id="about" class="p-note">
-  
-    <p>hello, I am Ed and I will share my life and technical articles that I am interested in here</p>
-
-  
-  
-    <p>
-      Find me on
-      
-      
-      
-        
-        
-          <a class="icon u-url" target="_blank" rel="noopener me" href="https://github.com/China-Chris" aria-label="github" title="github">
-            <i class="fa-brands fa-github"></i><!--
-      ---></a><!--
-    ---><!--
-    --->, 
-        
-      
-        
-        
-          <a class="icon u-url" target="_blank" rel="noopener me" href="/@Ed17899676" aria-label="twitter" title="twitter">
-            <i class="fa-brands fa-twitter"></i><!--
-      ---></a><!--
-    ---><!--
-    ---> and 
-        
-      
-        
-        
-          <a class="icon u-email" target="_blank" rel="noopener" href="mailto:edchiris@gmail.com" aria-label="mail" title="mail">
-            <i class="fa-solid fa-envelope"></i><!--
-      ---></a>
-        <!--
-    --->.
-        
-      
-    </p>
-  
-</section>
-
-<section id="writing">
-  <span class="h1"><a href="/archives/">Writing</a></span>
-  
-  <ul class="post-list">
-    
-    
-      
-    
-    
-      <li class="post-item">
-        
-    <div class="meta">
-      
-        
-          <time datetime="2023-07-23T18:05:44.962Z" class="dt-published" itemprop="datePublished">2023-07-24</time>
-        
-      
-    </div>
-
-
-        <span>
-    
-        <a class="" href="/2023/07/24/hello-world/">Hello World</a>
-    
-
-
-</span>
-      </li>
-    
-  </ul>
-  
-</section>
+      <span lang="zh-CN" aria-current="true">中文</span>
 
 
 
-        
-        <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
-    
-    
-    2016-2023
-    ed
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/life/">life</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/friendshiplink/">friendshiplink</a></li><!--
-     -->
-      </ul>
+      <a lang="en" hreflang="en" href="en/index.html" aria-label="Switch to English">EN</a>
+
+
+</div>
+
+    <button type="button" class="theme" aria-label="切换明暗主题"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button>
+  </header>
+  <div class="shade" hidden></div>
+  <aside id="rail">
+    <a class="portrait" href="#home" aria-label="返回首页"><img src="avatar.jpg" alt="Morty" width="136" height="136"></a>
+    <div class="languages" role="group" aria-label="切换语言">
+
+
+      <span lang="zh-CN" aria-current="true">中文</span>
+
+
+
+      <a lang="en" hreflang="en" href="en/index.html" aria-label="Switch to English">EN</a>
+
+
+</div>
+
+    <nav aria-label="主导航">
+
+        <a href="#home" data-section="home" aria-current="location">首页</a>
+
+        <a href="#blog" data-section="blog" >博客</a>
+
+        <a href="illustrations/index.html" data-section="illustrations" >插画</a>
+
+        <a href="#friends" data-section="friends" >友链</a>
+
     </nav>
-  </div>
-</footer>
+    <div class="social">
+      <a target="_blank" rel="noopener" href="https://github.com/China-Chris" aria-label="GitHub · China-Chris"><svg><use href="#github"/></svg></a>
+<a target="_blank" rel="noopener" href="https://x.com/Morty_happy" aria-label="X · Morty_happy"><svg><use href="#x"/></svg></a>
+<a target="_blank" rel="noopener" href="https://t.me/Just_Scribbling" aria-label="Telegram · Just Scribbling" title="Telegram · Just Scribbling"><svg aria-hidden="true"><use href="#telegram"/></svg></a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/menghan-zhou-a036ab33a/" aria-label="LinkedIn · Morty"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+<a href="mailto:edchiris@gmail.com" aria-label="给 Morty 写邮件"><svg><use href="#mail"/></svg></a>
 
+      <button type="button" class="theme" aria-label="切换明暗主题"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button>
     </div>
-    <!-- styles -->
+  </aside>
+  <div class="column">
+    <main>
+<section id="home">
+  <h1>你好！</h1>
+
+  <p>我特别喜欢《<a target="_blank" rel="noopener" href="https://www.adultswim.com/videos/rick-and-morty">瑞克和莫蒂</a>》。如果你也喜欢，说不定我们能成为好朋友。</p>
+
+  <p>我是 <strong>Morty（邪恶版）</strong>，在 <a class="org-link" target="_blank" rel="noopener" href="https://x.com/HSKChain"><img src="hashkey-chain.jpg" alt="" width="22" height="22"><strong>HashKey Chain</strong></a> 做全栈开发，也在 <a class="org-link" target="_blank" rel="noopener" href="https://x.com/GCCofCommons"><img src="gcc.png" alt="" width="22" height="22"><strong>GCC</strong></a> 做资助志愿者。</p>
+
+  <p>做过 BD、运维和产品，也创过业。销售还没试过。</p>
+  <p>我想在<a href="#blog">博客</a>里多写写金融，也聊聊其他感兴趣的话题。</p>
+  <ul>
+    <li>我常看的 BTC 指标来自 <a target="_blank" rel="noopener" href="https://fuckbtc.com/">fuckbtc.com</a>。在我的加密货币持仓中，<strong>BTC</strong> 占比最高。</li>
+    <li>我有个专门用来瞎逼逼的 <a class="org-link" target="_blank" rel="noopener" href="https://t.me/Just_Scribbling"><svg aria-hidden="true"><use href="#telegram"/></svg>TG 频道</a>，里面尽是些不值一提的鸡零狗碎。</li>
+    <li>欢迎在 <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/menghan-zhou-a036ab33a/">LinkedIn</a> 上联系我，聊聊你最近在做什么。</li>
+  </ul>
+
+  <div class="social"><a target="_blank" rel="noopener" href="https://github.com/China-Chris" aria-label="GitHub · China-Chris"><svg><use href="#github"/></svg></a>
+<a target="_blank" rel="noopener" href="https://x.com/Morty_happy" aria-label="X · Morty_happy"><svg><use href="#x"/></svg></a>
+<a target="_blank" rel="noopener" href="https://t.me/Just_Scribbling" aria-label="Telegram · Just Scribbling" title="Telegram · Just Scribbling"><svg aria-hidden="true"><use href="#telegram"/></svg></a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/menghan-zhou-a036ab33a/" aria-label="LinkedIn · Morty"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+<a href="mailto:edchiris@gmail.com" aria-label="给 Morty 写邮件"><svg><use href="#mail"/></svg></a>
+</div>
+</section>
+<section id="blog">
+
+    <h2>博客</h2>
+    <p>暂无文章。</p>
+
+</section>
+<section id="friends">
+  <h2>友链</h2>
 
 
+    <div class="entry">
 
-  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/>
+        <a href="https://lurenbian.eth.limo/" target="_blank" rel="noopener noreferrer">
+          <img src="lurenbian.jpg" alt="路人蝙（lurenbian）" width="56" height="56" loading="lazy">
+        </a>
+
+      <div>
+        <h3><a href="https://lurenbian.eth.limo/" target="_blank" rel="noopener noreferrer">路人蝙（lurenbian） <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+        <p>一位我非常敬重的朋友。</p>
+
+          <blockquote>愿波斯赠我夜莺，愿罗马赐我以剑</blockquote>
 
 
-    <!-- jquery -->
+          <p class="friend-post">
+            <span>最新文章</span>
+            <a href="https://lurenbian.eth.limo/writings/decentralization-as-a-vocation.html" target="_blank" rel="noopener noreferrer">以 Decentralization 为志业 ↗</a>
+            <time datetime="2026-11-25">2026-11-25</time>
+          </p>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous"></script>
+      </div>
+    </div>
 
+</section>
+<p class="credit">
 
+    特别鸣谢 <a target="_blank" rel="noopener" href="https://kaiyi.cool/">Kaiyi</a>，本站的设计灵感来自他的博客。
 
-
-<!-- clipboard -->
-
-
-<script src="/js/main.js"></script>
-
-<!-- search -->
-
-<!-- Baidu Analytics -->
-
-<!-- Cloudflare Analytics -->
-
-<!-- Disqus Comments -->
-
-<!-- utterances Comments -->
-
+</p>
+</main>
+    <footer>
+      <span>© 2026 Morty</span>
+      <a target="_blank" rel="noopener" href="https://github.com/China-Chris">GitHub ↗</a>
+      <a href="mailto:edchiris@gmail.com">邮件 ↗</a>
+    </footer>
+  </div>
 </body>
 </html>

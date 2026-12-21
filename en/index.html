@@ -1,0 +1,157 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morty’s Blog</title>
+  <meta name="description" content="Morty is a full-stack developer at HashKey Chain and a grants volunteer at GCC. Notes on finance, Bitcoin, and entrepreneurship.">
+  <link rel="canonical" href="https://china-chris.github.io/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://china-chris.github.io/">
+  <link rel="alternate" hreflang="en" href="https://china-chris.github.io/en/">
+  <link rel="icon" href="../avatar.jpg">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../style.css">
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.18c-3.24.71-3.92-1.37-3.92-1.37-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.8 2.73 1.28 3.4.98.11-.76.41-1.28.74-1.57-2.59-.29-5.31-1.29-5.31-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.6.24 2.78.12 3.08.74.81 1.2 1.85 1.2 3.12 0 4.46-2.73 5.44-5.33 5.73.42.37.79 1.08.79 2.19v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="M3 3h5.5L21 21h-5.5zM3 21l7.4-8.4M13.6 10L20 3"/></symbol>
+    <symbol id="telegram" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" stroke="none" d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24ZM5 11.5l12.6-5.2c.9-.3 1.2.2 1.1 1l-1.9 10.1c-.2 1.1-.8 1.3-1.6.8l-4.6-3.4c-.5-.4-.4-.7 0-1.1l5-4.7c.3-.3 0-.5-.3-.3l-6.8 4.4c-.4.3-.8.3-1.3.2l-2.3-.8c-.8-.3-.7-.7.1-1Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="3"/>
+      <circle cx="7" cy="7" r="1.3" fill="currentColor" stroke="none"/>
+      <path d="M7 11v6.5M11.5 11v6.5m0-3.5a3 3 0 0 1 6 0v3.5" stroke-width="2.3"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 0 1-10-10A9 9 0 1 0 21 13Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+
+  <header class="mobile">
+    <button id="menu" aria-label="Open navigation" aria-controls="rail" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a href="#home"><img src="../avatar.jpg" alt="" width="30" height="30">Morty</a>
+    <div class="languages" role="group" aria-label="Switch language">
+
+
+      <a lang="zh-CN" hreflang="zh-CN" href="../index.html" aria-label="切换到中文">中文</a>
+
+
+
+      <span lang="en" aria-current="true">EN</span>
+
+
+</div>
+
+    <button type="button" class="theme" aria-label="Toggle light and dark mode"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button>
+  </header>
+  <div class="shade" hidden></div>
+  <aside id="rail">
+    <a class="portrait" href="#home" aria-label="Back home"><img src="../avatar.jpg" alt="Morty" width="136" height="136"></a>
+    <div class="languages" role="group" aria-label="Switch language">
+
+
+      <a lang="zh-CN" hreflang="zh-CN" href="../index.html" aria-label="切换到中文">中文</a>
+
+
+
+      <span lang="en" aria-current="true">EN</span>
+
+
+</div>
+
+    <nav aria-label="Main navigation">
+
+        <a href="#home" data-section="home" aria-current="location">Home</a>
+
+        <a href="#blog" data-section="blog" >Blog</a>
+
+        <a href="illustrations/index.html" data-section="illustrations" >Illustrations</a>
+
+        <a href="#friends" data-section="friends" >Friends</a>
+
+    </nav>
+    <div class="social">
+      <a target="_blank" rel="noopener" href="https://github.com/China-Chris" aria-label="GitHub · China-Chris"><svg><use href="#github"/></svg></a>
+<a target="_blank" rel="noopener" href="https://x.com/Morty_happy" aria-label="X · Morty_happy"><svg><use href="#x"/></svg></a>
+<a target="_blank" rel="noopener" href="https://t.me/Just_Scribbling" aria-label="Telegram · Just Scribbling" title="Telegram · Just Scribbling"><svg aria-hidden="true"><use href="#telegram"/></svg></a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/menghan-zhou-a036ab33a/" aria-label="LinkedIn · Morty"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+<a href="mailto:edchiris@gmail.com" aria-label="Email Morty"><svg><use href="#mail"/></svg></a>
+
+      <button type="button" class="theme" aria-label="Toggle light and dark mode"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button>
+    </div>
+  </aside>
+  <div class="column">
+    <main>
+<section id="home">
+  <h1>Hi, there!</h1>
+
+  <p>I’m a huge fan of <a target="_blank" rel="noopener" href="https://www.adultswim.com/videos/rick-and-morty"><em>Rick and Morty</em></a>. If you are too, we might just become good friends.</p>
+
+  <p>I&#39;m <strong>Morty (the evil one)</strong>, a full-stack developer at <a class="org-link" target="_blank" rel="noopener" href="https://x.com/HSKChain"><img src="../hashkey-chain.jpg" alt="" width="22" height="22"><strong>HashKey Chain</strong></a>. I also volunteer on the grants team at <a class="org-link" target="_blank" rel="noopener" href="https://x.com/GCCofCommons"><img src="../gcc.png" alt="" width="22" height="22"><strong>GCC</strong></a>.</p>
+
+  <p>I’ve worked in BD, IT ops, and product. I’ve also run a startup but haven’t tried sales yet.</p>
+  <p>On this <a href="#blog">blog</a>, I want to write more about finance and whatever else catches my interest.</p>
+  <ul>
+    <li>The BTC indicators I follow come from <a target="_blank" rel="noopener" href="https://fuckbtc.com/">fuckbtc.com</a>. <strong>BTC</strong> is my largest crypto holding.</li>
+    <li>I have a <a class="org-link" target="_blank" rel="noopener" href="https://t.me/Just_Scribbling"><svg aria-hidden="true"><use href="#telegram"/></svg>Telegram channel</a> just for shooting the shit. Mostly little things that hardly seem worth mentioning.</li>
+    <li>Connect with me on <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/menghan-zhou-a036ab33a/">LinkedIn</a> and tell me what you’re building.</li>
+  </ul>
+
+  <div class="social"><a target="_blank" rel="noopener" href="https://github.com/China-Chris" aria-label="GitHub · China-Chris"><svg><use href="#github"/></svg></a>
+<a target="_blank" rel="noopener" href="https://x.com/Morty_happy" aria-label="X · Morty_happy"><svg><use href="#x"/></svg></a>
+<a target="_blank" rel="noopener" href="https://t.me/Just_Scribbling" aria-label="Telegram · Just Scribbling" title="Telegram · Just Scribbling"><svg aria-hidden="true"><use href="#telegram"/></svg></a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/menghan-zhou-a036ab33a/" aria-label="LinkedIn · Morty"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+<a href="mailto:edchiris@gmail.com" aria-label="Email Morty"><svg><use href="#mail"/></svg></a>
+</div>
+</section>
+<section id="blog">
+
+    <h2>Blog</h2>
+    <p>No posts yet.</p>
+
+</section>
+<section id="friends">
+  <h2>Friends</h2>
+
+
+    <div class="entry">
+
+        <a href="https://lurenbian.eth.limo/" target="_blank" rel="noopener noreferrer">
+          <img src="../lurenbian.jpg" alt="lurenbian" width="56" height="56" loading="lazy">
+        </a>
+
+      <div>
+        <h3><a href="https://lurenbian.eth.limo/" target="_blank" rel="noopener noreferrer">lurenbian <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+        <p>A friend I deeply respect.</p>
+
+          <blockquote>May Persia give me a nightingale, and Rome a sword.</blockquote>
+
+
+          <p class="friend-post">
+            <span>Latest post</span>
+            <a href="https://lurenbian.eth.limo/writings/decentralization-as-a-vocation.html" target="_blank" rel="noopener noreferrer">Decentralization as a Vocation ↗</a>
+            <time datetime="2026-11-25">2026-11-25</time>
+          </p>
+
+      </div>
+    </div>
+
+</section>
+<p class="credit">
+
+    Special thanks to <a target="_blank" rel="noopener" href="https://kaiyi.cool/">Kaiyi</a>, whose blog inspired the design of this site.
+
+</p>
+</main>
+    <footer>
+      <span>© 2026 Morty</span>
+      <a target="_blank" rel="noopener" href="https://github.com/China-Chris">GitHub ↗</a>
+      <a href="mailto:edchiris@gmail.com">Email ↗</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 234">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.2" fill="#485d52"/>
+    </pattern>
+    <g id="petal">
+      <path d="M0 0Q-40-37 0-91Q40-37 0 0" fill="#aff799"/>
+      <path d="M0 0V-86" stroke="#284733" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="416" height="234" fill="#10291f"/>
+  <rect width="416" height="234" fill="url(#dots)"/>
+  <g transform="translate(320 117)">
+    <circle r="105" fill="none" stroke="#83b578" stroke-dasharray="4 5"/>
+    <use href="#petal"/><use href="#petal" transform="rotate(45)"/>
+    <use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/>
+    <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/>
+    <use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/>
+    <circle r="12" fill="#fff5bb"/>
+  </g>
+  <text x="26" y="127" font-family="Helvetica,Arial,sans-serif" font-size="52" font-weight="bold" letter-spacing="-2" fill="#f4fff5">Cluster</text>
+  <text x="29" y="160" font-family="monospace" font-size="14" letter-spacing="2.4" fill="#aff799">ADVENTURE X</text>
+</svg>
