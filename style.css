@@ -262,6 +262,8 @@ h2 span { font-weight: 500; }
   margin: 22px 0 8px;
 }
 .reading-list li { display: flex; align-items: center; gap: 16px; margin: 0; }
+.reading-list .book-cover { flex: none; }
+.reading-list .book-cover img { width: auto; height: 132px; }
 .reading-list img {
   flex: none;
   object-fit: contain;
