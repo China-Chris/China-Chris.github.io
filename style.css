@@ -255,7 +255,7 @@ h2 span { font-weight: 500; }
 .spark-feed { max-width: 32.5rem; margin-inline: auto; }
 .spark-feed .spark-list { display: grid; gap: 24px; }
 .spark-feed h1 { font-size: clamp(1.75rem, 4vw, 2.2rem); margin-bottom: 20px; }
-.spark-carousel { max-width: 38rem; }
+.spark-carousel { max-width: 48rem; }
 .spark-heading,.spark-controls:not([hidden]) { display: flex; align-items: center; }
 .spark-heading { justify-content: space-between; gap: 12px; margin-bottom: 20px; }
 .spark-heading h2 { margin: 0; }
@@ -302,6 +302,9 @@ h2 span { font-weight: 500; }
   scroll-snap-stop: always;
   scroll-margin-block-start: 5rem;
 }
+@media (min-width: 680px) {
+  .spark-carousel .spark { flex-basis: 68%; }
+}
 .spark-carousel .spark:last-child { scroll-snap-align: end; }
 .spark-carousel .spark:only-child { flex-basis: 100%; }
 .spark header,.spark a { display: flex; align-items: center; }
@@ -346,7 +349,7 @@ h2 span { font-weight: 500; }
   font-size: 26px;
 }
 .spark-text { font-size: 1rem; line-height: 1.75; }
-.spark-text :is(h2,h3) { margin-bottom: 1.1em; font-size: 1.13em; }
+.spark :is(h2,h3) { margin-bottom: 1.1em; font-size: 1.13em; }
 .spark-text p { white-space: pre-line; }
 .spark-text p + p { margin-top: 1.15em; }
 .spark-meta { display: block; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--edge); }
