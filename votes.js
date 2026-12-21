@@ -27,9 +27,13 @@
   function render(button, row) {
     if (!row || row.slug !== button.dataset.topic || !Number.isSafeInteger(row.total)) return;
     const pressed = Boolean(row.mine);
+    const initial = Number(button.dataset.initial) || 0;
+    const hearts = initial + row.total;
     button.setAttribute('aria-pressed', String(pressed));
-    button.querySelector('strong').textContent = row.total > 0 ? row.total : '';
+    button.querySelector('strong').textContent = hearts > 0 ? hearts : '';
     button.title = pressed ? (english ? 'Undo vote' : '取消想看') : (english ? 'Vote for this topic' : '我想看这篇');
+    if (initial) button.title += english ? ' · Hearts include a starting balance and reader votes' : ' · 爱心总数包含初始爱心和读者投票';
+    button.setAttribute('aria-description', `${hearts} ${english ? 'hearts' : '颗爱心'} · ${button.title}`);
     button.hidden = false;
     button.disabled = false;
   }

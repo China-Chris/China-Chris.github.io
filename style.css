@@ -233,10 +233,6 @@ h2 span { font-weight: 500; }
 .topic-actions { flex: none; display: grid; justify-items: end; gap: 8px; }
 .topic-actions > span { color: var(--soft); background: var(--panel); font-size: .82rem; padding: 2px 9px; border-radius: 6px; }
 .topic-actions > .priority { color: var(--blue); font-weight: 700; }
-.vote-row { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 6px 12px; }
-.author-hearts { color: var(--soft); font-size: .84rem; white-space: nowrap; }
-.author-hearts b { color: #da365a; font-size: 1rem; }
-[data-theme="dark"] .author-hearts b { color: #ff91a8; }
 .vote:not([hidden]) {
   display: inline-flex; align-items: center; gap: 6px; min-height: 38px;
   padding: 6px 10px; border: 1px solid var(--edge); border-radius: 20px;
