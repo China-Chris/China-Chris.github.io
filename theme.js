@@ -49,6 +49,61 @@
     });
     mobile.addEventListener('change', () => drawer(false));
 
+    const previews = document.querySelectorAll('.post-preview');
+    for (const preview of previews) {
+      const summary = preview.querySelector('summary');
+      const card = preview.querySelector('.preview-card');
+      let hovering = false;
+      function position() {
+        delete preview.dataset.side;
+        if (!preview.open) return;
+        const { top, bottom } = summary.getBoundingClientRect();
+        const above = top - (mobile.matches ? 64 : 0);
+        const below = window.innerHeight - bottom;
+        const height = card.offsetHeight + 8;
+        if (above >= height) preview.dataset.side = 'above';
+        else if (below >= height) preview.dataset.side = 'below';
+      }
+      preview.addEventListener('toggle', () => {
+        if (!preview.open) hovering = false;
+        position();
+      });
+      window.addEventListener('resize', position);
+      summary.querySelector('.preview-title').addEventListener('pointerenter', event => {
+        if (event.pointerType !== 'mouse' || preview.open) return;
+        hovering = true;
+        preview.open = true;
+        position();
+      });
+      preview.addEventListener('pointerleave', () => {
+        if (hovering && !preview.contains(document.activeElement)) preview.open = false;
+      });
+      summary.addEventListener('focus', () => {
+        if (summary.matches(':focus-visible')) preview.open = true;
+      });
+      summary.addEventListener('click', event => {
+        // The first click keeps a hover preview open instead of collapsing it.
+        if (hovering && preview.open && event.detail > 0) event.preventDefault();
+        hovering = false;
+      });
+      preview.addEventListener('focusout', event => {
+        if (!preview.contains(event.relatedTarget)) preview.open = false;
+      });
+    }
+    document.addEventListener('pointerdown', event => {
+      for (const preview of previews) {
+        if (preview.open && !preview.contains(event.target)) preview.open = false;
+      }
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      for (const preview of previews) {
+        if (!preview.open) continue;
+        if (preview.contains(document.activeElement)) preview.querySelector('summary').focus();
+        preview.open = false;
+      }
+    });
+
     if (!sections.length) return;
     function highlight() {
       const bottom = window.scrollY > 0 && window.innerHeight + window.scrollY >= root.scrollHeight - 2;
